@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Prompt Generator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>AI Prompt Generator</h1>
+        <p>Create effective AI prompts easily!</p>
+
+        <label>Enter Your Task</label>
+        <textarea id="task" placeholder="Enter your task"></textarea>
+
+        <label>Select Role</label>
+        <select id="role">
+            <option>Teacher</option>
+            <option>Python Trainer</option>
+            <option>Career Counselor</option>
+            <option>Software Developer</option>
+            <option>Content Writer</option>
+        </select>
+
+        <label>Enter Context</label>
+        <textarea id="context" placeholder="Enter context"></textarea>
+
+        <label>Select Audience</label>
+        <select id="audience">
+            <option>Beginner</option>
+            <option>College Student</option>
+            <option>Intermediate</option>
+            <option>Advanced</option>
+        </select>
+
+        <label>Select Tone</label>
+        <select id="tone">
+            <option>Simple and Friendly</option>
+            <option>Professional</option>
+            <option>Academic</option>
+            <option>Creative</option>
+        </select>
+
+        <label>Output Format</label>
+        <select id="format">
+            <option>Paragraph</option>
+            <option>Bullet Points</option>
+            <option>Table</option>
+            <option>Step by Step</option>
+            <option>Quiz Questions</option>
+        </select>
+
+        <label>Additional Instructions</label>
+        <textarea id="instructions" placeholder="Enter instructions"></textarea>
+
+        <button onclick="generatePrompt()">Generate Prompt</button>
+        <button onclick="copyPrompt()">Copy Prompt</button>
+        <button onclick="resetForm()">Reset</button>
+
+        <h2>Generated Prompt</h2>
+
+        <div id="result">
+            Your prompt will appear here.
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
